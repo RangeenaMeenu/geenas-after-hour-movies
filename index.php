@@ -1,5 +1,4 @@
 <?php
-declare(strict_types=1);
 
 session_start();
 // Reset coupon and booking selections on every page load
@@ -42,7 +41,7 @@ $movies = [
         'poster' => 'crazy-stupid-love.jpg'
     ],
     [
-        'title' => 'Hit Man (2023)',
+        'title' => 'Hit Man (2024)',
         'tag' => 'A little chaos',
         'poster' => 'hit-man.jpg'
     ],
