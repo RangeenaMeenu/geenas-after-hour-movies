@@ -768,3 +768,48 @@ footer {
 }
 
 
+/* Compact movie posters */
+
+.movie-grid {
+    grid-template-columns: repeat(2, minmax(0, 145px));
+    justify-content: center;
+    gap: 14px;
+}
+
+.movie-card .poster {
+    aspect-ratio: 2 / 3;
+}
+
+@media (min-width: 768px) {
+    .movie-grid {
+        grid-template-columns: repeat(3, minmax(0, 165px));
+        gap: 20px;
+    }
+}
+
+
+/* Compact snack images */
+
+.snack-grid {
+    grid-template-columns: repeat(2, minmax(0, 135px));
+    justify-content: center;
+    gap: 14px;
+}
+
+.snack-image-wrap {
+    aspect-ratio: 1 / 1;
+}
+
+.snack-name {
+    font-size: 13px;
+    padding: 8px 4px;
+}
+
+@media (min-width: 768px) {
+    .snack-grid {
+        grid-template-columns: repeat(4, minmax(0, 145px));
+        gap: 18px;
+    }
+}
+
+
