@@ -477,4 +477,14 @@ a:hover { text-decoration: underline; }
     display: none !important;
 }
 
+/* Match Extras checkbox fill to text input background */
+
+.addon-grid .option-card input[type="checkbox"] {
+    background-color: #101010;
+}
+
+/* Keep selected checkboxes gold */
+.addon-grid .option-card input[type="checkbox"]:checked {
+    background-color: var(--gold);
+}
 
