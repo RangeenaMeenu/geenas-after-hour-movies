@@ -294,10 +294,9 @@ function e(string $value): string {
 
         </header>
 
-
         <section class="ticket-movie">
 
-            <p class="eyebrow">ADMIT ONE + LEO</p>
+            <p class="eyebrow">ADMIT ONE CUTE SPARKIE + LEO</p>
 
             <h1><?= e($booking['movie_title']) ?></h1>
 
