@@ -395,32 +395,6 @@ a:hover { text-decoration: underline; }
     .section-heading { align-items: flex-start; }
 }
 
-
-/* EXTRAS - SCREENSHOT COLOUR PALETTE */
-
-.addon-grid .option-card {
-    background: #17171d;
-    border: 1px solid #393840;
-    color: #e8e6e5;
-}
-
-/* Checkbox accent */
-.addon-grid .option-card input[type="checkbox"] {
-    accent-color: #d6b36a;
-}
-
-/* Selected card */
-.addon-grid .option-card:has(input:checked) {
-    background: #211e19;
-    border-color: #d6b36a;
-}
-
-/* Selected checkbox */
-.addon-grid .option-card input[type="checkbox"]:checked {
-    accent-color: #d6b36a;
-}
-
-
 /* =====================================
    DESKTOP GRID LAYOUT
 ===================================== */
@@ -442,4 +416,65 @@ a:hover { text-decoration: underline; }
     }
 
 }
+
+
+/* EXTRAS - MATCH THE ORIGINAL DESIGN */
+
+.addon-grid .option-card {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-height: 62px;
+    padding: 12px 14px;
+    background: #17171d;
+    border: 1px solid #393840;
+    border-radius: 12px;
+    color: #e8e6e5;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+/* Original dark outlined checkbox */
+.addon-grid .option-card input[type="checkbox"] {
+    appearance: none !important;
+    -webkit-appearance: none !important;
+    flex: 0 0 20px;
+    width: 20px;
+    height: 20px;
+    margin: 0;
+    padding: 0;
+    background: transparent;
+    border: 2px solid #77736b;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* Gold when selected */
+.addon-grid .option-card input[type="checkbox"]:checked {
+    background: #d6b36a;
+    border-color: #d6b36a;
+}
+
+.addon-grid .option-card input[type="checkbox"]:checked::after {
+    content: "✓";
+    display: block;
+    color: #17130e;
+    font-size: 14px;
+    font-weight: bold;
+    text-align: center;
+    line-height: 17px;
+}
+
+/* Selected card */
+.addon-grid .option-card:has(input:checked) {
+    background: #211e19;
+    border-color: #d6b36a;
+}
+
+/* Remove old decorative tick */
+.addon-grid .checkmark {
+    display: none !important;
+}
+
 
