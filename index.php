@@ -21,12 +21,36 @@ $csrf = $_SESSION['csrf'];
 $draftToken = $_SESSION['draft_token'];
 
 $movies = [
-    ['title' => 'EBENEZER', 'tag' => 'A little mystery'],
-    ['title' => 'LOVE ACTUALLY', 'tag' => 'A Christmas classic'],
-    ['title' => 'A Walk to Remember', 'tag' => 'A heartfelt romance'],
-    ['title' => 'Crazy, Stupid, Love.', 'tag' => 'Rom-com energy'],
-    ['title' => 'Hit Man (2023)', 'tag' => 'A little chaos'],
-    ['title' => 'Suburban Sasquatch', 'tag' => 'Questionable cinema'],
+    [
+        'title' => 'EBENEZER',
+        'tag' => 'A little mystery',
+        'poster' => 'ebenezer.jpg'
+    ],
+    [
+        'title' => 'LOVE ACTUALLY',
+        'tag' => 'A Christmas classic',
+        'poster' => 'love-actually.jpg'
+    ],
+    [
+        'title' => 'A Walk to Remember',
+        'tag' => 'A heartfelt romance',
+        'poster' => 'a-walk-to-remember.jpg'
+    ],
+    [
+        'title' => 'Crazy, Stupid, Love.',
+        'tag' => 'Rom-com energy',
+        'poster' => 'crazy-stupid-love.jpg'
+    ],
+    [
+        'title' => 'Hit Man (2023)',
+        'tag' => 'A little chaos',
+        'poster' => 'hit-man.jpg'
+    ],
+    [
+        'title' => 'Suburban Sasquatch',
+        'tag' => 'Questionable cinema',
+        'poster' => 'suburban-sasquatch.jpg'
+    ],
 ];
 
 $snacks = [
@@ -167,27 +191,20 @@ $addons = [
                     <button
                         class="movie-card"
                         type="button"
-                        data-movie="<?= htmlspecialchars($movie['title'], ENT_QUOTES) ?>"
+                        data-movie="<?= htmlspecialchars($movie['title'], ENT_QUOTES, 'UTF-8') ?>"
                     >
 
                         <span class="poster poster-<?= $i + 1 ?>">
-
-                            <span class="poster-kicker">
-                                GEENA'S AFTER HOUR MOVIES PRESENTS
-                            </span>
-
-                            <strong>
-                                <?= htmlspecialchars($movie['title']) ?>
-                            </strong>
-
-                            <small>
-                                <?= htmlspecialchars($movie['tag']) ?>
-                            </small>
-
+                            <img
+                                class="poster-image"
+                                src="assets/images/posters/<?= htmlspecialchars($movie['poster'], ENT_QUOTES, 'UTF-8') ?>"
+                                alt="<?= htmlspecialchars($movie['title'], ENT_QUOTES, 'UTF-8') ?> movie poster"
+                                loading="lazy"
+                            >
                         </span>
 
                         <span class="movie-choice">
-                            <?= htmlspecialchars($movie['title']) ?>
+                            <?= htmlspecialchars($movie['title'], ENT_QUOTES, 'UTF-8') ?>
                         </span>
 
                     </button>

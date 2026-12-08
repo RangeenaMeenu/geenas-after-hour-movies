@@ -576,3 +576,93 @@ footer {
         font-size: 12px;
     }
 }
+
+
+/* Actual movie poster images */
+
+.poster {
+    display: block;
+    position: relative;
+    width: 100%;
+    aspect-ratio: 2 / 3;
+    overflow: hidden;
+    padding: 0;
+    border-radius: 10px;
+    background: #171717;
+}
+
+.poster-image {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    border-radius: inherit;
+}
+
+/* Movie selection cards */
+
+.movie-card {
+    min-width: 0;
+    overflow: hidden;
+}
+
+.movie-choice {
+    display: block;
+    margin-top: 10px;
+    text-align: center;
+}
+
+
+/* =================================
+   MOVIE POSTER GRID
+================================= */
+
+.movie-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+    width: 100%;
+}
+
+.movie-card {
+    width: 100%;
+    min-width: 0;
+    overflow: hidden;
+}
+
+.movie-card .poster {
+    display: block;
+    position: relative;
+    width: 100%;
+    aspect-ratio: 2 / 3;
+    padding: 0;
+    overflow: hidden;
+    border-radius: 10px;
+    background: #171717;
+}
+
+.movie-card .poster-image {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    border-radius: inherit;
+}
+
+.movie-card .movie-choice {
+    display: block;
+    margin-top: 10px;
+    text-align: center;
+}
+
+/* Three posters per row on larger screens */
+
+@media (min-width: 768px) {
+    .movie-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 22px;
+    }
+}
+
