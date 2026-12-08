@@ -56,14 +56,14 @@ $movies = [
 
 $snacks = [
     ['title' => 'Pretzels', 'image' => 'pretzels.jpg'],
-    ['title' => 'Chips', 'image' => 'chips.jpg'],
+    ['title' => 'Chips', 'image' => 'kettle-chips.jpg'],
     ['title' => 'Pepsi Max', 'image' => 'pepsi-max.jpg'],
     ['title' => 'Thick Shake', 'image' => 'thick-shake.jpg'],
     ['title' => 'Chocolate', 'image' => 'chocolate.jpg'],
     ['title' => 'Skittles', 'image' => 'skittles.jpg'],
     ['title' => 'Lightly Sparkling Water', 'image' => 'sparkling-water.jpg'],
     ['title' => 'Raspberry liquorice', 'image' => 'raspberry-liquorice.jpg'],
-    ['title' => 'Fairy Floss', 'image' => 'fairy-floss.jpg'],
+    ['title' => 'Fairy Floss', 'image' => 'fairy-floss.png'],
     ['title' => "Apple Pie McDonald's", 'image' => 'apple-pie.jpg']
 ];
 
