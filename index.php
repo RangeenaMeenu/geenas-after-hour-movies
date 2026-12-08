@@ -53,16 +53,20 @@ $movies = [
     ],
 ];
 
+
 $snacks = [
-    'Pretzels',
-    'Pepsi Max',
-    'Thick Shake',
-    'Chocolate',
-    'Skittles',
-    'Lightly Sparkling Water',
-    'Raspberry liquorice',
-    "Apple Pie McDonald's"
+    ['title' => 'Pretzels', 'image' => 'pretzels.jpg'],
+    ['title' => 'Chips', 'image' => 'chips.jpg'],
+    ['title' => 'Pepsi Max', 'image' => 'pepsi-max.jpg'],
+    ['title' => 'Thick Shake', 'image' => 'thick-shake.jpg'],
+    ['title' => 'Chocolate', 'image' => 'chocolate.jpg'],
+    ['title' => 'Skittles', 'image' => 'skittles.jpg'],
+    ['title' => 'Lightly Sparkling Water', 'image' => 'sparkling-water.jpg'],
+    ['title' => 'Raspberry liquorice', 'image' => 'raspberry-liquorice.jpg'],
+    ['title' => 'Fairy Floss', 'image' => 'fairy-floss.jpg'],
+    ['title' => "Apple Pie McDonald's", 'image' => 'apple-pie.jpg']
 ];
+
 
 $addons = [
     'Back scratches',
@@ -231,23 +235,31 @@ $addons = [
 
             </div>
 
-
-            <div class="option-grid">
+            <div class="snack-grid">
 
                 <?php foreach ($snacks as $snack): ?>
 
-                    <label class="option-card">
+                    <label class="option-card snack-card">
 
                         <input
                             type="checkbox"
                             name="snacks[]"
-                            value="<?= htmlspecialchars($snack, ENT_QUOTES) ?>"
+                            value="<?= htmlspecialchars($snack['title'], ENT_QUOTES, 'UTF-8') ?>"
                         >
+
+                        <span class="snack-image-wrap">
+                            <img
+                                class="snack-image"
+                                src="assets/images/snacks/<?= htmlspecialchars($snack['image'], ENT_QUOTES, 'UTF-8') ?>"
+                                alt="<?= htmlspecialchars($snack['title'], ENT_QUOTES, 'UTF-8') ?>"
+                                loading="lazy"
+                            >
+                        </span>
 
                         <span class="checkmark">✓</span>
 
-                        <span>
-                            <?= htmlspecialchars($snack) ?>
+                        <span class="snack-name">
+                            <?= htmlspecialchars($snack['title'], ENT_QUOTES, 'UTF-8') ?>
                         </span>
 
                     </label>
