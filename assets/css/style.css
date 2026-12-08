@@ -488,3 +488,15 @@ a:hover { text-decoration: underline; }
     background-color: var(--gold);
 }
 
+/* Extras tiles match text input background */
+
+.addon-grid .option-card {
+    background-color: #101010;
+}
+
+/* Keep the same background when selected */
+.addon-grid .option-card:has(input:checked) {
+    background-color: #101010;
+    border-color: var(--gold);
+}
+
