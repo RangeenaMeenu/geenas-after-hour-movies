@@ -26,7 +26,7 @@ $movies = [
         'poster' => 'ebenezer.jpg'
     ],
     [
-        'title' => 'LOVE ACTUALLY',
+        'title' => 'Love Actually',
         'tag' => 'A Christmas classic',
         'poster' => 'love-actually.jpg'
     ],
