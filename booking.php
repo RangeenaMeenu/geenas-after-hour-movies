@@ -100,7 +100,7 @@ foreach ($snacks as $snack) {
 
 $allowedAddons = [
     'Back scratches',
-    'Head/Neck scratches',
+    'Head/neck scratches',
     'Blue lingerie',
     'Black lingerie'
 ];
