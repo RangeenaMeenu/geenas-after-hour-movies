@@ -420,3 +420,26 @@ a:hover { text-decoration: underline; }
     accent-color: #d6b36a;
 }
 
+
+/* =====================================
+   DESKTOP GRID LAYOUT
+===================================== */
+
+@media (min-width: 901px) {
+
+    /* All six movies in one row */
+    .movie-grid {
+        grid-template-columns: repeat(6, minmax(0, 1fr));
+        max-width: 100%;
+        gap: 14px;
+    }
+
+    /* Five snacks per row */
+    .snack-grid {
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+        max-width: 100%;
+        gap: 16px;
+    }
+
+}
+
