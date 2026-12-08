@@ -2,6 +2,11 @@
 declare(strict_types=1);
 
 session_start();
+// Reset coupon and booking selections on every page load
+$_SESSION['coupon_claimed'] = false;
+unset($_SESSION['coupon_code']);
+
+$_SESSION['draft_token'] = bin2hex(random_bytes(32));
 
 if (empty($_SESSION['csrf'])) {
     $_SESSION['csrf'] = bin2hex(random_bytes(32));
@@ -126,7 +131,6 @@ $addons = [
             <div class="section-heading">
 
                 <div>
-                    <p class="eyebrow">01 / THE FEATURE</p>
                     <h2>Choose your movie</h2>
                 </div>
 
@@ -192,10 +196,6 @@ $addons = [
 
             </div>
 
-            <p class="hint" id="movieHint">
-                Tap a poster to select it, or type your own title above.
-            </p>
-
         </section>
 
 
@@ -206,8 +206,7 @@ $addons = [
             <div class="section-heading">
 
                 <div>
-                    <p class="eyebrow">02 / THE SNACK BAR</p>
-                    <h2>Something to snack on?</h2>
+                    <h2>Something to snack on Luke?</h2>
                     <p class="subcopy">Choose as many as you like.</p>
                 </div>
 
@@ -250,9 +249,8 @@ $addons = [
             <div class="section-heading">
 
                 <div>
-                    <p class="eyebrow">03 / THE EXTRAS</p>
-                    <h2>Make it extra cosy</h2>
-                    <p class="subcopy">Optional, but highly recommended.</p>
+                    <h2>Extras?</h2>
+                    <p class="subcopy">Optional. Pick at your own risk.</p>
                 </div>
 
                 <span class="price-pill">10 kisses each</span>
@@ -294,7 +292,6 @@ $addons = [
             <div class="section-heading">
 
                 <div>
-                    <p class="eyebrow">04 / THE FINAL COUNT</p>
                     <h2>Review & book</h2>
                 </div>
 
@@ -432,7 +429,7 @@ $addons = [
 
 <footer class="footer">
 
-    MADE WITH A LITTLE EXTRA LOVE
+    MADE WITH A LITTLE EXTRA CARE
     <span>♥</span>
 
 </footer>

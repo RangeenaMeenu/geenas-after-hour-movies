@@ -273,7 +273,7 @@ function e(string $value): string {
 
         <p class="eyebrow">BOOKING CONFIRMED</p>
 
-        <h1>Your ticket is ready!</h1>
+        <h1>Lukie, your ticket is ready!</h1>
 
         <p class="hero-copy">
             Your movie date is officially booked.
@@ -297,7 +297,7 @@ function e(string $value): string {
 
         <section class="ticket-movie">
 
-            <p class="eyebrow">ADMIT ONE</p>
+            <p class="eyebrow">ADMIT ONE + LEO</p>
 
             <h1><?= e($booking['movie_title']) ?></h1>
 
@@ -402,7 +402,7 @@ function e(string $value): string {
 
             <p>No refunds. No exchanges.</p>
 
-            <h3>Can't wait to see you. ♥</h3>
+            <h3>Can't wait to see you ♥</h3>
 
         </footer>
 
