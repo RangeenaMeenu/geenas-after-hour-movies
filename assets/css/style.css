@@ -1,5 +1,579 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap');
-:root{--bg:#101014;--panel:#19191f;--panel2:#202027;--gold:#d8b879;--gold2:#f0d7a2;--text:#f5f1e9;--muted:#aaa6a0;--line:#34333a;--red:#a64d57}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% -15%,#30271f 0,#17161a 38%,var(--bg) 72%);color:var(--text);font-family:'DM Sans',sans-serif;min-height:100vh}.topbar{height:76px;padding:0 max(24px,calc((100% - 1120px)/2));display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff12;background:#101014d9}.brand{display:flex;align-items:center;gap:11px;color:var(--text);text-decoration:none;font-size:12px;font-weight:700;letter-spacing:2px}.brand-mark{width:29px;height:29px;display:grid;place-items:center;border:1px solid var(--gold);color:var(--gold);font-family:'Playfair Display';font-size:19px}.top-note{font-size:9px;letter-spacing:2px;color:var(--muted)}.shell{width:min(100% - 40px,1000px);margin:0 auto}.hero{text-align:center;padding:78px 0 45px}.eyebrow{color:var(--gold);font-size:9px;letter-spacing:2.4px;font-weight:700;margin:0 0 14px}.hero h1,.admin-head h1,.confirmation-card h1{font:500 clamp(40px,7vw,68px)/1.08 'Playfair Display',serif;letter-spacing:-1.4px;margin:0}.hero h1 em,.confirmation-card h1 em{color:var(--gold2);font-weight:500}.hero-copy{color:var(--muted);max-width:510px;margin:18px auto 0;line-height:1.8;font-size:13px}.hero-rule{display:flex;align-items:center;justify-content:center;gap:15px;color:#b5a58b;font-size:9px;letter-spacing:2px;margin-top:37px}.hero-rule span{color:var(--gold)}.section-block{padding:38px 0 43px;border-top:1px solid var(--line)}.section-heading{display:flex;align-items:center;justify-content:space-between;gap:20px;margin-bottom:25px}.section-heading h2{font:500 31px 'Playfair Display',serif;margin:0}.section-heading .eyebrow{margin-bottom:8px}.subcopy{color:var(--muted);font-size:12px;margin:7px 0 0}.price-pill{border:1px solid #806b48;color:var(--gold2);border-radius:30px;padding:8px 13px;font-size:10px;white-space:nowrap}.field-label{display:block;color:var(--muted);font-size:11px;margin-bottom:9px}.text-input{width:100%;border:1px solid var(--line);background:#141419;color:var(--text);border-radius:7px;padding:14px 15px;font:13px 'DM Sans';outline:none}.text-input:focus{border-color:var(--gold)}.movie-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:13px;margin-top:20px}.movie-card{border:0;background:none;color:var(--text);padding:0;text-align:left;cursor:pointer;min-width:0}.poster{aspect-ratio:2/2.85;border:1px solid #ffffff22;border-radius:5px;display:flex;flex-direction:column;justify-content:space-between;padding:12px 10px;overflow:hidden;position:relative;box-shadow:0 10px 25px #0005;transition:.2s;isolation:isolate;background:linear-gradient(145deg,#51433b,#17171d 60%)}.poster:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 25%,#e9c88a33,transparent 48%),linear-gradient(0deg,#000b,transparent 75%);z-index:-1}.poster-2{background:linear-gradient(145deg,#672f36,#1a1820)}.poster-3{background:linear-gradient(145deg,#536b75,#1a1c27)}.poster-4{background:linear-gradient(145deg,#b27b47,#28202a)}.poster-5{background:linear-gradient(145deg,#426c67,#171b22)}.poster-6{background:linear-gradient(145deg,#53604a,#24202a)}.poster-kicker{font-size:6px;letter-spacing:1.3px;color:#f2dfbd}.poster strong{font:600 clamp(14px,1.8vw,21px)/1.04 'Playfair Display',serif;text-align:center;text-shadow:0 2px 10px #000}.poster small{font-size:8px;text-align:center;color:#e4d3b6}.movie-choice{display:block;font-size:10px;line-height:1.4;color:#c9c4bc;margin-top:9px}.movie-card.selected .poster{border:2px solid var(--gold);transform:translateY(-4px);box-shadow:0 0 0 3px #d8b87922,0 12px 25px #0007}.movie-card.selected .movie-choice{color:var(--gold2)}.hint{font-size:10px;color:var(--gold);min-height:15px;margin:12px 0 0}.option-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:11px}.option-card{min-height:60px;border:1px solid var(--line);background:#17171d;border-radius:7px;padding:13px;display:flex;align-items:center;gap:11px;color:#e7e1d8;font-size:12px;cursor:pointer;transition:.15s}.option-card:has(input:checked){border-color:var(--gold);background:#29241d;color:var(--gold2)}.option-card input{position:absolute;opacity:0;pointer-events:none}.checkmark{width:17px;height:17px;border:1px solid #716b61;border-radius:4px;display:grid;place-items:center;font-size:11px;color:transparent;flex:0 0 auto}.option-card:has(input:checked) .checkmark{background:var(--gold);border-color:var(--gold);color:#17130e}.summary-card{border:1px solid var(--line);border-radius:9px;padding:21px 23px;background:#17171d}.summary-line,.summary-total{display:flex;justify-content:space-between;align-items:center;padding:10px 0;font-size:12px}.summary-line{color:#c5c0b8;border-bottom:1px solid #ffffff0d}.summary-line strong{color:var(--text);font-weight:600}.summary-line small{color:#77736e}.summary-total{padding-top:18px;font-size:14px;color:var(--gold2)}.summary-total strong{font:600 24px 'Playfair Display',serif}.coupon-card{margin-top:18px;padding:22px;border:1px dashed #756343;border-radius:9px;background:#211e1a}.coupon-card h3{font:500 23px 'Playfair Display';margin:0}.coupon-card>p:not(.eyebrow):not(.coupon-feedback){color:#b8afa2;font-size:11px;line-height:1.6}.coupon-row{display:flex;gap:10px;margin-top:15px}.coupon-row .text-input{flex:1}.button{border:0;border-radius:6px;padding:14px 19px;font:600 11px 'DM Sans';letter-spacing:.3px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:15px}.button:disabled{opacity:.55;cursor:not-allowed}.button-outline{background:transparent;border:1px solid var(--gold);color:var(--gold2);white-space:nowrap}.button-primary{background:linear-gradient(120deg,#e3c58e,#b7945c);color:#1a1712}.submit-button{width:100%;margin-top:23px;padding:18px;font-size:12px}.submit-button span{font-size:17px}.coupon-feedback{color:var(--gold2);font-size:11px;min-height:14px;margin:10px 0 0}.fine-print{text-align:center;color:#77716a;font-size:10px;line-height:1.7;margin:16px 0 0}.footer{text-align:center;color:#6f6a63;font-size:8px;letter-spacing:2px;padding:35px 15px}.footer span{color:var(--gold);margin-left:7px}.narrow-shell{max-width:650px}.confirmation-card{padding:64px 0;text-align:center}.confirmation-card>.hero-copy{margin-bottom:30px}.ticket{max-width:470px;margin:32px auto 18px;background:#f4f0e7;color:#1a1a1c;border-radius:9px;overflow:hidden;text-align:left;box-shadow:0 20px 50px #0007}.ticket-top,.ticket-bottom{display:flex;justify-content:space-between;padding:14px 19px;background:#e9e1d1;color:#5d503c;font-size:8px;letter-spacing:1.8px;font-weight:700}.ticket-admit{border:1px solid #8e7b5c;padding:4px 7px}.ticket-body{padding:27px 25px}.ticket-body h2{font:600 29px/1.15 'Playfair Display',serif;margin:0 0 9px}.ticket-body .eyebrow{color:#907548}.ticket-ref{font-size:9px;letter-spacing:1.4px;color:#82765f}.ticket-meta{display:grid;grid-template-columns:1fr 1fr;gap:16px;border-top:1px dashed #b9ad99;border-bottom:1px dashed #b9ad99;padding:17px 0;margin:20px 0}.ticket-meta small{display:block;font-size:7px;letter-spacing:1.4px;color:#8a7a60;margin-bottom:6px}.ticket-meta strong{font-size:10px;line-height:1.5;display:block;font-weight:600}.ticket-total{display:flex;justify-content:space-between;align-items:center;font-size:9px;letter-spacing:1px}.ticket-total strong{font:600 19px 'Playfair Display';color:#7e6032}.qr-wrap{text-align:center;margin:23px auto 0;width:max-content}.qr-wrap>div{background:#fff;padding:8px;border-radius:5px;min-width:166px;min-height:166px;display:grid;place-items:center}.qr-wrap img{display:block}.qr-wrap small{display:block;font-size:7px;letter-spacing:1.4px;margin-top:9px;color:#74664f}.ticket-bottom{background:#e9e1d1}.ticket-bottom span:last-child{color:#a45d5c;font-size:14px}.admin-head{padding:60px 0 30px}.admin-head h1{font-size:52px}.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:9px;background:#17171d}.booking-table{width:100%;border-collapse:collapse;text-align:left;min-width:700px}.booking-table th{font-size:9px;text-transform:uppercase;letter-spacing:1.3px;color:var(--gold);font-weight:600;background:#211f20;padding:17px 15px}.booking-table td{padding:17px 15px;border-top:1px solid var(--line);font-size:11px;color:#d6d0c8}.booking-table tr:hover td{background:#ffffff05}.ref-cell{color:var(--gold2)!important;font-weight:700;letter-spacing:.5px}.details-link{color:var(--gold2);font-size:11px;text-decoration:none;white-space:nowrap}.details-link:hover{text-decoration:underline}.empty-state{text-align:center!important;color:var(--muted)!important;padding:40px!important}.detail-list{margin:30px 0;text-align:left;border-top:1px solid var(--line)}.detail-row{display:flex;justify-content:space-between;gap:20px;padding:14px 0;border-bottom:1px solid var(--line);font-size:11px}.detail-row span{color:var(--muted)}.detail-row strong{text-align:right;max-width:65%;font-weight:600}.total-row{color:var(--gold2);font-size:14px}.admin-qr{display:flex;align-items:center;gap:20px;text-align:left;padding:20px;background:#19191f;border-radius:8px}.admin-qr #qrcode{background:#fff;padding:8px;border-radius:5px;min-width:166px;min-height:166px;display:grid;place-items:center}.admin-qr p{margin-bottom:10px}.qr-fallback{font-size:10px;color:#222;padding:10px}
-@media(max-width:760px){.topbar{height:64px;padding:0 18px}.top-note{font-size:7px;letter-spacing:1px}.shell{width:min(100% - 32px,1000px)}.hero{padding:60px 0 35px}.hero h1{font-size:47px}.section-block{padding:30px 0}.section-heading h2{font-size:25px}.movie-grid{grid-template-columns:repeat(3,1fr);gap:15px 10px}.poster{padding:10px 7px}.poster strong{font-size:18px}.option-grid{grid-template-columns:repeat(2,1fr)}.option-card{font-size:11px;padding:12px 10px;min-height:58px}.coupon-row{flex-direction:column}.button-outline{width:100%}.confirmation-card{padding:48px 0}.ticket-body{padding:22px 18px}.ticket-meta{gap:10px}.admin-head{padding:45px 0 24px}.admin-head h1{font-size:43px}.detail-row{align-items:flex-start}.detail-row strong{max-width:60%}.admin-qr{flex-direction:column;align-items:flex-start}.summary-card{padding:17px}.price-pill{font-size:9px;padding:7px 10px}}
-@media(max-width:380px){.hero h1{font-size:40px}.movie-grid{gap:12px 8px}.poster strong{font-size:15px}.movie-choice{font-size:9px}.section-heading{align-items:flex-start}.section-heading h2{font-size:22px}}
+
+/* =========================================
+   GEENA'S AFTER HOUR MOVIES
+   Main cinema stylesheet
+========================================= */
+
+:root {
+    --bg: #090909;
+    --surface: #141414;
+    --surface-light: #1d1d1d;
+    --gold: #d6b36a;
+    --gold-light: #f0d69b;
+    --text: #f7f3eb;
+    --muted: #aaa39a;
+    --border: rgba(214, 179, 106, 0.22);
+    --danger: #e58b8b;
+    --radius: 16px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background:
+        radial-gradient(ellipse at top, rgba(115, 78, 30, 0.13), transparent 45%),
+        var(--bg);
+    color: var(--text);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+
+button,
+input {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+a {
+    color: var(--gold-light);
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Main layout */
+
+.container {
+    width: min(100% - 36px, 1050px);
+    margin: 0 auto;
+}
+
+header,
+.topbar {
+    padding: 24px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.brand {
+    color: var(--gold-light);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(23px, 5vw, 34px);
+    letter-spacing: 1px;
+    font-weight: normal;
+}
+
+.tagline {
+    color: var(--muted);
+    font-size: 11px;
+    letter-spacing: 4px;
+    margin-top: 5px;
+}
+
+main {
+    padding: 36px 0 70px;
+}
+
+.hero {
+    text-align: center;
+    padding: 35px 0 45px;
+}
+
+.hero h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(32px, 6vw, 54px);
+    font-weight: normal;
+    line-height: 1.15;
+    margin: 0 0 12px;
+}
+
+.hero p {
+    color: var(--muted);
+    margin: 0;
+}
+
+/* Sections */
+
+.section {
+    margin: 0 0 38px;
+}
+
+.section-heading {
+    margin-bottom: 18px;
+}
+
+.section-heading h2,
+.section h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: normal;
+    font-size: 25px;
+    margin: 0 0 5px;
+}
+
+.section-heading p,
+.helper-text {
+    color: var(--muted);
+    font-size: 13px;
+    margin: 0;
+}
+
+.step-number {
+    color: var(--gold);
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 7px;
+}
+
+/* Movie cards */
+
+.movie-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.movie-card {
+    position: relative;
+    display: block;
+    overflow: hidden;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 0;
+    color: var(--text);
+    text-align: left;
+    transition: border-color 0.2s, transform 0.2s;
+}
+
+.movie-card:hover {
+    border-color: var(--gold);
+    transform: translateY(-3px);
+}
+
+.movie-card.selected {
+    border: 2px solid var(--gold);
+    box-shadow: 0 0 20px rgba(214, 179, 106, 0.13);
+}
+
+.movie-poster {
+    min-height: 165px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 18px;
+    text-align: center;
+    background: linear-gradient(145deg, #382b1b, #111 75%);
+    color: var(--gold-light);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 23px;
+}
+
+.movie-card:nth-child(2) .movie-poster {
+    background: linear-gradient(145deg, #502e39, #151015);
+}
+
+.movie-card:nth-child(3) .movie-poster {
+    background: linear-gradient(145deg, #263d42, #101718);
+}
+
+.movie-card:nth-child(4) .movie-poster {
+    background: linear-gradient(145deg, #493e26, #17140d);
+}
+
+.movie-card:nth-child(5) .movie-poster {
+    background: linear-gradient(145deg, #263b4b, #10151b);
+}
+
+.movie-card:nth-child(6) .movie-poster {
+    background: linear-gradient(145deg, #42322c, #17110e);
+}
+
+.movie-info {
+    padding: 13px;
+}
+
+.movie-title {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.movie-select-label {
+    color: var(--muted);
+    font-size: 11px;
+    margin-top: 4px;
+}
+
+.movie-card.selected .movie-select-label {
+    color: var(--gold-light);
+}
+
+/* Selection cards */
+
+.selection-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.selection-card {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    padding: 15px;
+    min-height: 58px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    background: var(--surface);
+    color: var(--text);
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.selection-card:hover {
+    border-color: var(--gold);
+}
+
+.selection-card.selected {
+    background: rgba(214, 179, 106, 0.10);
+    border-color: var(--gold);
+}
+
+.selection-card input {
+    accent-color: var(--gold);
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+}
+
+.selection-card span {
+    font-size: 14px;
+}
+
+/* Inputs */
+
+input[type="text"],
+input[type="search"] {
+    width: 100%;
+    min-height: 48px;
+    padding: 12px 15px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    background: #101010;
+    color: var(--text);
+    outline: none;
+}
+
+input[type="text"]:focus,
+input[type="search"]:focus {
+    border-color: var(--gold);
+}
+
+input::placeholder {
+    color: #777;
+}
+
+.input-label {
+    display: block;
+    color: var(--gold-light);
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+/* Price and review */
+
+.review-box {
+    background: linear-gradient(145deg, #1b1812, #111);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 22px;
+}
+
+.review-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.07);
+    font-size: 14px;
+}
+
+.review-row:last-child {
+    border-bottom: 0;
+}
+
+.review-row span:last-child {
+    color: var(--gold-light);
+    text-align: right;
+}
+
+.total-row {
+    margin-top: 10px;
+    padding-top: 18px;
+    border-top: 1px solid var(--gold);
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.total-row span:last-child {
+    font-size: 24px;
+    color: var(--gold);
+}
+
+/* Coupon */
+
+.coupon-box {
+    margin-top: 20px;
+    padding: 18px;
+    border: 1px dashed var(--gold);
+    border-radius: 13px;
+    background: rgba(214, 179, 106, 0.06);
+}
+
+.coupon-box p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.coupon-input-row {
+    display: flex;
+    gap: 10px;
+    margin-top: 12px;
+}
+
+.coupon-input-row input {
+    min-width: 0;
+}
+
+.coupon-message {
+    font-size: 13px;
+    margin-top: 10px;
+}
+
+.warning-text {
+    color: var(--gold-light);
+    font-size: 12px;
+    margin-top: 12px;
+}
+
+/* Buttons */
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 48px;
+    padding: 12px 22px;
+    border-radius: 10px;
+    border: 1px solid var(--gold);
+    background: var(--gold);
+    color: #17120a;
+    font-weight: bold;
+    transition: 0.2s;
+    text-align: center;
+}
+
+.btn:hover {
+    background: var(--gold-light);
+    text-decoration: none;
+    transform: translateY(-1px);
+}
+
+.btn-secondary {
+    background: transparent;
+    color: var(--gold-light);
+}
+
+.btn-secondary:hover {
+    background: rgba(214, 179, 106, 0.1);
+    color: var(--gold-light);
+}
+
+.btn:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.submit-button {
+    width: 100%;
+    margin-top: 22px;
+    min-height: 58px;
+    font-size: 16px;
+    letter-spacing: 0.5px;
+}
+
+/* Footer */
+
+footer {
+    padding: 25px 0;
+    border-top: 1px solid var(--border);
+    text-align: center;
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.footer-heart {
+    color: var(--gold);
+}
+
+/* Confirmation and ticket */
+
+.ticket-page {
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+.ticket {
+    overflow: hidden;
+    border-radius: 18px;
+}
+
+.ticket-header {
+    text-align: center;
+    padding: 25px;
+}
+
+.ticket-content {
+    padding: 25px;
+}
+
+.ticket-reference {
+    letter-spacing: 2px;
+    font-size: 13px;
+}
+
+.ticket-qr {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.ticket-qr img,
+.ticket-qr canvas {
+    max-width: 100%;
+}
+
+.counter-message {
+    text-align: center;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-top: 20px;
+}
+
+/* Admin table */
+
+.admin-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+}
+
+.admin-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 650px;
+}
+
+.admin-table th,
+.admin-table td {
+    padding: 14px;
+    border-bottom: 1px solid var(--border);
+    text-align: left;
+    font-size: 13px;
+}
+
+.admin-table th {
+    color: var(--gold-light);
+    background: var(--surface);
+}
+
+.admin-table td {
+    color: var(--text);
+}
+
+.admin-table tr:last-child td {
+    border-bottom: 0;
+}
+
+/* Responsive layout */
+
+@media (max-width: 700px) {
+    .container {
+        width: min(100% - 28px, 1050px);
+    }
+
+    main {
+        padding-top: 22px;
+    }
+
+    .movie-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .movie-poster {
+        min-height: 130px;
+        font-size: 19px;
+    }
+
+    .movie-info {
+        padding: 10px;
+    }
+
+    .movie-title {
+        font-size: 12px;
+    }
+
+    .selection-grid {
+        grid-template-columns: 1fr;
+        gap: 9px;
+    }
+
+    .selection-card {
+        min-height: 54px;
+    }
+
+    .hero {
+        padding: 25px 0 32px;
+    }
+
+    .coupon-input-row {
+        flex-direction: column;
+    }
+
+    .coupon-input-row .btn {
+        width: 100%;
+    }
+
+    .review-box {
+        padding: 17px;
+    }
+}
+
+@media (max-width: 360px) {
+    .movie-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .movie-poster {
+        min-height: 110px;
+        font-size: 16px;
+    }
+
+    .review-row {
+        font-size: 12px;
+    }
+}
