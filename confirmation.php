@@ -410,15 +410,6 @@ function e(string $value): string {
 
 
     <div class="ticket-actions">
-
-        <button
-            class="button button-primary"
-            onclick="window.print()"
-            type="button"
-        >
-            Print / Save Ticket
-        </button>
-
         <p class="fine-print">
             Keep this ticket handy for your movie date.
         </p>
