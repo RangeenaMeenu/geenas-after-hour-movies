@@ -394,3 +394,29 @@ a:hover { text-decoration: underline; }
     .movie-choice, .snack-name { font-size: 10px; }
     .section-heading { align-items: flex-start; }
 }
+
+
+/* EXTRAS - SCREENSHOT COLOUR PALETTE */
+
+.addon-grid .option-card {
+    background: #17171d;
+    border: 1px solid #393840;
+    color: #e8e6e5;
+}
+
+/* Checkbox accent */
+.addon-grid .option-card input[type="checkbox"] {
+    accent-color: #d6b36a;
+}
+
+/* Selected card */
+.addon-grid .option-card:has(input:checked) {
+    background: #211e19;
+    border-color: #d6b36a;
+}
+
+/* Selected checkbox */
+.addon-grid .option-card input[type="checkbox"]:checked {
+    accent-color: #d6b36a;
+}
+
