@@ -666,3 +666,39 @@ footer {
     }
 }
 
+
+/* Remove spacing around movie posters */
+
+.movie-card {
+    padding: 0 !important;
+    border: none;
+    background: transparent;
+}
+
+.movie-card .poster {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    border: none;
+    border-radius: 10px;
+    overflow: hidden;
+    aspect-ratio: 2 / 3;
+}
+
+.movie-card .poster-image {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    margin: 0;
+    padding: 0;
+    border: none;
+    border-radius: 0;
+}
+
+.movie-card .movie-choice {
+    padding: 0;
+    margin-top: 10px;
+}
+
+
