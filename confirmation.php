@@ -258,7 +258,6 @@ function e(string $value): string {
 <header class="topbar">
 
     <a class="brand" href="index.php">
-        <span class="brand-mark">G</span>
         GEENA'S AFTER HOUR MOVIES
     </a>
 
