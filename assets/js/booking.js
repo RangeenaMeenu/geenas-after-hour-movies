@@ -48,6 +48,11 @@ document.addEventListener('DOMContentLoaded', () => {
     // MOVIE SELECTION
     // ------------------------------------------------
 
+    const couponMessage = document.querySelector('.coupon-message');
+    if (couponMessage) {
+        couponMessage.textContent = '';
+    }
+
     function selectMovie(title) {
         selectedMovie.value = title;
         customMovie.value = '';
