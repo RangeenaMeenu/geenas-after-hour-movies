@@ -74,7 +74,8 @@ $allowedSnacks = [
     'Lightly Sparkling Water',
     'Raspberry liquorice',
     'Fairy Floss',
-    "Apple Pie McDonald's"
+    "Apple Pie McDonald's",
+    'Popcorn'
 ];
 
 $snacks = $_POST['snacks'] ?? [];

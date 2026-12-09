@@ -36,7 +36,7 @@ $movies = [
         'poster' => 'a-walk-to-remember.jpg'
     ],
     [
-        'title' => 'Crazy, Stupid, Love.',
+        'title' => 'Crazy, Stupid, Love',
         'tag' => 'Rom-com energy',
         'poster' => 'crazy-stupid-love.jpg'
     ],
@@ -63,7 +63,8 @@ $snacks = [
     ['title' => 'Lightly Sparkling Water', 'image' => 'sparkling-water.jpg'],
     ['title' => 'Raspberry liquorice', 'image' => 'raspberry-liquorice.jpg'],
     ['title' => 'Fairy Floss', 'image' => 'fairy-floss.png'],
-    ['title' => "Apple Pie McDonald's", 'image' => 'apple-pie.jpg']
+    ['title' => "Apple Pie McDonald's", 'image' => 'apple-pie.jpg'],
+    ['title' => "Popcorn", 'image' => 'popcorn.jpg']
 ];
 
 
