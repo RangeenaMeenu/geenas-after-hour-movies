@@ -371,9 +371,9 @@ a:hover { text-decoration: underline; }
     .hero h1 { font-size: clamp(34px, 8vw, 46px); }
     .hero-copy { font-size: 13px; }
     .section-block { margin-bottom: 38px; }
-    .movie-grid { grid-template-columns: repeat(2, minmax(0, 145px)); gap: 12px; max-width: 100%; margin-top: 18px; }
+    .movie-grid { grid-template-columns: repeat(3, minmax(0, 1fr));gap: 10px;max-width: 100%;margin-top: 18px;}
     .movie-choice { font-size: 11px; min-height: 42px; }
-    .snack-grid { grid-template-columns: repeat(2, minmax(0, 135px)); gap: 12px; }
+    .snack-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; max-width: 100%;}
     .snack-name { font-size: 11px; min-height: 38px; }
     .option-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .section-heading h2 { font-size: 22px; }
@@ -382,8 +382,14 @@ a:hover { text-decoration: underline; }
 @media (max-width: 430px) {
     .topbar { justify-content: center; text-align: center; }
     .top-note { width: 100%; text-align: center; }
-    .movie-grid { grid-template-columns: repeat(2, minmax(0, 145px)); gap: 9px; }
-    .snack-grid { grid-template-columns: repeat(2, minmax(0, 135px)); gap: 9px; }
+    .movie-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+}
+    .snack-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+}
     .price-pill { padding: 5px 9px; font-size: 11px; }
     .coupon-row { flex-direction: column; }
     .coupon-row .button { width: 100%; }
