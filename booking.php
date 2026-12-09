@@ -66,12 +66,14 @@ if ($movie === '' || mb_strlen($movie) > 150) {
 
 $allowedSnacks = [
     'Pretzels',
+    'Chips',
     'Pepsi Max',
     'Thick Shake',
     'Chocolate',
     'Skittles',
     'Lightly Sparkling Water',
     'Raspberry liquorice',
+    'Fairy Floss',
     "Apple Pie McDonald's"
 ];
 
